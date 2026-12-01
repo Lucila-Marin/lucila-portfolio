@@ -4,16 +4,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lucila Marín | UX/UI Designer</title>
+    <meta name="theme-color" content="#2b1738">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2718%27 fill=%27%232b1738%27/%3E%3Ctext x=%2732%27 y=%2745%27 font-family=%27Arial,sans-serif%27 font-size=%2738%27 font-weight=%27700%27 text-anchor=%27middle%27 fill=%27%23ff7ac0%27%3EL%3C/text%3E%3C/svg%3E">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Lucila Marín | UX/UI Designer">
+    <meta property="og:description" content="Portfolio de Lucila Marín, UX/UI Designer en Almería: experiencia, proyectos y un caso de estudio de app móvil de gestión agrícola.">
+    <meta property="og:image" content="https://lucila-marin.github.io/lucila-portfolio/profile.jpg">
+    <meta property="og:url" content="https://lucila-marin.github.io/lucila-portfolio/">
     <meta name="description" content="Lucila Marín, UX/UI Designer en Almería. Portfolio, experiencia y proyectos, incluida una app móvil de gestión agrícola diseñada desde cero.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
 
         :root {
             --pink: #e91e8c;
+            --pink-text: #c4146f;
             --pink-soft: #ff7ac0;
             --plum: #2b1738;
             --muted: #6f6177;
@@ -36,6 +43,7 @@
         }
 
         a { color: inherit; }
+        a:focus-visible, button:focus-visible { outline: 3px solid var(--pink); outline-offset: 3px; border-radius: 6px; }
         svg.lucide { width: 1em; height: 1em; stroke-width: 1.6; flex: none; }
 
         /* ---------- Navegación ---------- */
@@ -103,8 +111,8 @@
             text-decoration: none; transition: transform .2s, background .2s;
         }
         .btn:hover { transform: translateY(-2px); }
-        .btn-primary { background: var(--pink); color: #fff; }
-        .btn-primary:hover { background: #ff2a9c; }
+        .btn-primary { background: var(--pink-text); color: #fff; }
+        .btn-primary:hover { background: #a8105f; }
         .btn-ghost { border: 1.5px solid rgba(255,255,255,.35); color: #fff; }
         .btn-ghost:hover { background: rgba(255,255,255,.1); }
 
@@ -131,7 +139,7 @@
         .entry + .entry { margin-top: 1.25rem; }
         .entry h3 { display: flex; align-items: center; gap: .15rem; font-size: 1rem; font-weight: 600; }
         .entry h3 svg { color: var(--pink); font-size: 1.1rem; margin-left: -.2rem; }
-        .entry .sub { color: var(--pink); font-size: .9rem; font-weight: 500; margin-top: .1rem; }
+        .entry .sub { color: var(--pink-text); font-size: .9rem; font-weight: 500; margin-top: .1rem; }
         .entry p { color: var(--muted); font-size: .92rem; margin-top: .3rem; }
 
         /* Skills */
@@ -150,7 +158,7 @@
         .project .tile { background: #fff; margin-bottom: .8rem; }
         .project h3 { font-size: 1rem; font-weight: 600; }
         .project p { color: var(--muted); font-size: .88rem; margin: .25rem 0 .9rem; flex: 1; }
-        .project .go { display: inline-flex; align-items: center; gap: .4rem; color: var(--pink); font-weight: 600; font-size: .86rem; }
+        .project .go { display: inline-flex; align-items: center; gap: .4rem; color: var(--pink-text); font-weight: 600; font-size: .86rem; }
         .project.feature { grid-column: 1 / -1; background: var(--plum); border-color: var(--plum); color: #fff; flex-direction: row; gap: 1.2rem; align-items: center; }
         .project.feature .tile { background: var(--pink); color: #fff; margin: 0; width: 52px; height: 52px; font-size: 1.5rem; }
         .project.feature p { color: #d9c9e0; margin-bottom: .7rem; }
@@ -166,19 +174,19 @@
         .pill {
             display: inline-flex; align-items: center; gap: .4rem;
             padding: .4rem 1rem; border-radius: 999px; font-size: .88rem; font-weight: 600;
-            background: var(--tint); color: var(--pink);
+            background: var(--tint); color: var(--pink-text);
         }
-        .pill.hl { background: var(--pink); color: #fff; }
+        .pill.hl { background: var(--pink-text); color: #fff; }
         .pill.soft { background: var(--cream); color: var(--plum); border: 1px solid var(--edge); font-weight: 500; }
 
         /* Formación */
         .edu { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.3rem; }
         .edu-item h3 { display: flex; gap: .5rem; align-items: flex-start; font-size: .95rem; font-weight: 600; line-height: 1.35; }
         .edu-item h3 svg { color: var(--pink); margin-top: .2rem; font-size: 1.05rem; }
-        .edu-item .meta { color: var(--pink); font-size: .85rem; margin: .3rem 0 .35rem 1.55rem; font-weight: 500; }
+        .edu-item .meta { color: var(--pink-text); font-size: .85rem; margin: .3rem 0 .35rem 1.55rem; font-weight: 500; }
         .edu-item p { color: var(--muted); font-size: .84rem; margin-left: 1.55rem; line-height: 1.55; }
         .links { display: flex; flex-wrap: wrap; gap: .4rem 1rem; margin: .65rem 0 0 1.55rem; }
-        .links a { display: inline-flex; align-items: center; gap: .3rem; color: var(--pink); font-size: .84rem; font-weight: 600; text-decoration: none; }
+        .links a { display: inline-flex; align-items: center; gap: .3rem; color: var(--pink-text); font-size: .84rem; font-weight: 600; text-decoration: none; }
         .links a:hover { text-decoration: underline; }
 
         /* Contacto */
@@ -192,7 +200,7 @@
         footer {
             text-align: center; padding: 1.8rem 5% 2.2rem; color: var(--muted); font-size: .85rem;
         }
-        footer a { color: var(--pink); text-decoration: none; font-weight: 500; }
+        footer a { color: var(--pink-text); text-decoration: none; font-weight: 500; }
 
 
         /* ---------- Caso de estudio Vibranext ---------- */
@@ -225,7 +233,7 @@
         .ds-title small { font-weight: 500; color: #5f7089; font-size: .8rem; }
         .ds-grid { display: grid; grid-template-columns: 1.1fr 1fr 1.1fr; gap: 1.2rem; }
         .ds-box { background: #fff; border: 1px solid #e5e9ee; border-radius: 14px; padding: 1.1rem 1.2rem; }
-        .ds-box h4 { font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: #8a96a3; font-weight: 600; margin-bottom: .9rem; }
+        .ds-box h4 { font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: #5f7089; font-weight: 600; margin-bottom: .9rem; }
         .sw { display: grid; grid-template-columns: repeat(4, 1fr); gap: .6rem; }
         .sw i { display: block; height: 42px; border-radius: 10px; border: 1px solid rgba(0,0,0,.06); }
         .sw span { display: block; font-size: .68rem; color: #5f7089; margin-top: .25rem; text-align: center; }
@@ -541,7 +549,7 @@
             <h2><span class="tile"><i data-lucide="message-circle"></i></span>Contacto</h2>
             <p class="intro">¿Tienes un proyecto en mente? ¡Hablemos!</p>
             <div class="btns">
-                <a href="mailto:mrn.lucila@gmail.com?subject=Contacto desde Portfolio" class="btn btn-primary"><i data-lucide="mail"></i>mrn.lucila@gmail.com</a>
+                <a href="mailto:mrn.lucila@gmail.com?subject=Contacto%20desde%20Portfolio" class="btn btn-primary"><i data-lucide="mail"></i>mrn.lucila@gmail.com</a>
                 <a href="tel:+34643494516" class="btn btn-ghost"><i data-lucide="phone"></i>+34 643 494 516</a>
             </div>
         </section>
@@ -551,6 +559,7 @@
         <p>© 2026 Lucila Marín - UX/UI Designer | Almería, España</p>
     </footer>
 
+    <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
     <script>
         if (window.lucide) lucide.createIcons();
 
