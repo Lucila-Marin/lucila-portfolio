@@ -7,6 +7,7 @@
     <meta name="description" content="Lucila Marín, UX/UI Designer en Almería. Portfolio, experiencia y proyectos, incluida una app móvil de gestión agrícola diseñada desde cero.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
     <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -192,6 +193,57 @@
         }
         footer a { color: var(--pink); text-decoration: none; font-weight: 500; }
 
+
+        /* ---------- Caso de estudio Vibranext ---------- */
+        .case { padding: 0; overflow: hidden; }
+        .case-head { background: var(--plum); color: #fff; padding: 2.2rem 2.2rem 2rem; }
+        .case-head .tag {
+            display: inline-block; font-size: .72rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;
+            background: rgba(255,255,255,.14); border-radius: 999px; padding: .2rem .8rem; margin-bottom: .8rem;
+        }
+        .case-head h2 { font-size: clamp(1.5rem, 3.4vw, 2.1rem); text-transform: none; letter-spacing: 0; line-height: 1.2; margin-bottom: .7rem; display: block; }
+        .case-head p { color: #d9c9e0; max-width: 62ch; font-size: .98rem; }
+        .facts { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.2rem; }
+        .facts span { display: inline-flex; align-items: center; gap: .4rem; background: rgba(255,255,255,.1); border-radius: 999px; padding: .3rem .85rem; font-size: .84rem; color: #f3e6f7; }
+        .facts svg { color: #ff9fd3; }
+        .case-body { padding: 2rem 2.2rem 2.2rem; }
+        .case-body h3 { font-size: 1.05rem; font-weight: 700; margin-bottom: 1.1rem; }
+        .phones { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; align-items: start; margin-bottom: 2.4rem; }
+        .phone { text-align: center; }
+        .phone:nth-child(even) { margin-top: 1.6rem; }
+        .phone img { width: 100%; height: auto; display: block; filter: drop-shadow(0 18px 24px rgba(43,23,56,.28)); }
+        .phone figcaption { margin-top: .9rem; font-size: .84rem; font-weight: 600; color: var(--plum); }
+        .phone figcaption span { display: block; font-weight: 400; color: var(--muted); font-size: .8rem; line-height: 1.4; }
+        .story { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; margin-bottom: 2.4rem; }
+        .story div { background: var(--cream); border: 1px solid var(--edge); border-radius: 16px; padding: 1.2rem 1.3rem; }
+        .story .tile { margin-bottom: .7rem; background: #fff; }
+        .story b { display: block; font-size: .98rem; margin-bottom: .3rem; }
+        .story p { color: var(--muted); font-size: .88rem; }
+        .ds { background: #f7f9fb; border: 1px solid var(--edge); border-radius: 18px; padding: 1.6rem; font-family: 'Figtree', 'Poppins', sans-serif; color: #212a3a; }
+        .ds-title { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1.2rem; font-weight: 700; font-size: 1rem; }
+        .ds-title small { font-weight: 500; color: #5f7089; font-size: .8rem; }
+        .ds-grid { display: grid; grid-template-columns: 1.1fr 1fr 1.1fr; gap: 1.2rem; }
+        .ds-box { background: #fff; border: 1px solid #e5e9ee; border-radius: 14px; padding: 1.1rem 1.2rem; }
+        .ds-box h4 { font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: #8a96a3; font-weight: 600; margin-bottom: .9rem; }
+        .sw { display: grid; grid-template-columns: repeat(4, 1fr); gap: .6rem; }
+        .sw i { display: block; height: 42px; border-radius: 10px; border: 1px solid rgba(0,0,0,.06); }
+        .sw span { display: block; font-size: .68rem; color: #5f7089; margin-top: .25rem; text-align: center; }
+        .type-a { font-size: 1.6rem; font-weight: 700; line-height: 1.1; }
+        .type-b { font-size: .95rem; color: #5f7089; margin-top: .3rem; }
+        .type-c { font-size: .8rem; color: #8a96a3; margin-top: .1rem; }
+        .ds-btn { display: block; width: 100%; padding: .85rem; border-radius: 12px; background: #1fae75; color: #fff; text-align: center; font-weight: 600; box-shadow: 0 8px 16px -8px rgba(31,174,117,.6); margin-bottom: .6rem; }
+        .ds-btn.alt { background: #fff; color: #212a3a; border: 1px solid #d3dbe4; box-shadow: none; }
+        .ds-opt { display: flex; align-items: center; gap: .7rem; border: 1px solid #e5e9ee; border-radius: 12px; padding: .6rem .8rem; margin-bottom: .55rem; font-size: .88rem; font-weight: 600; }
+        .ds-opt.on { background: #d8f3e7; border: 1.5px solid #1fae75; color: #1fae75; }
+        .ds-opt:last-child { margin-bottom: 0; }
+        .ic { width: 34px; height: 34px; border-radius: 10px; display: flex; align-items: center; justify-content: center; flex: none; font-size: 1.05rem; }
+        .ds-icons { display: grid; grid-template-columns: repeat(4, 1fr); gap: .6rem; }
+        .ds-icons div { text-align: center; font-size: .7rem; color: #5f7089; }
+        .ds-icons .ic { margin: 0 auto .3rem; width: 42px; height: 42px; border-radius: 12px; font-size: 1.2rem; }
+        .ds-note { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: .5rem 1rem; align-items: center; font-size: .78rem; color: #5f7089; }
+        .ds-note b { display: inline-flex; gap: .35rem; align-items: center; color: #212a3a; }
+        .ds-note i.d { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+
         /* ---------- Adaptación a móvil ---------- */
         @media (max-width: 900px) {
             .edu { grid-template-columns: repeat(2, 1fr); }
@@ -212,7 +264,14 @@
             .hero-inner { flex-direction: column; align-items: flex-start; gap: 1.6rem; }
             .photo { width: 140px; height: 140px; }
         }
+        @media (max-width: 900px) {
+            .phones { grid-template-columns: repeat(2, 1fr); }
+            .phone:nth-child(even) { margin-top: 0; }
+            .story { grid-template-columns: 1fr; }
+            .ds-grid { grid-template-columns: 1fr; }
+        }
         @media (max-width: 520px) {
+            .case-head, .case-body { padding-left: 1.3rem; padding-right: 1.3rem; }
             .edu { grid-template-columns: 1fr; }
             .card { padding: 1.4rem 1.3rem; }
         }
@@ -231,6 +290,7 @@
             <li><a href="#experiencia">Experiencia</a></li>
             <li><a href="#skills">Skills</a></li>
             <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#vibranext">Vibranext</a></li>
             <li><a href="#herramientas">Herramientas</a></li>
             <li><a href="#formacion">Formación</a></li>
             <li><a href="#contacto">Contacto</a></li>
@@ -305,13 +365,13 @@
         <section class="card" id="portfolio">
                 <h2><span class="tile"><i data-lucide="sparkles"></i></span>Portfolio</h2>
                 <div class="projects">
-                    <a href="mailto:mrn.lucila@gmail.com?subject=Caso de estudio Vibranext" class="project feature">
+                    <a href="#vibranext" class="project feature">
                         <span class="tile"><i data-lucide="sprout"></i></span>
                         <div>
-                            <span class="tag">Caso de estudio · Prototipo bajo petición</span>
+                            <span class="tag">Caso de estudio</span>
                             <h3>Vibranext - App de gestión agrícola</h3>
-                            <p>App móvil diseñada desde cero: Cuaderno de Campo, invitaciones de equipo, perfil de usuario y un sistema de diseño propio. El prototipo completo se comparte en conversación.</p>
-                            <span class="go">Pedir acceso <i data-lucide="arrow-right"></i></span>
+                            <p>App móvil diseñada desde cero: Cuaderno de Campo, invitaciones de equipo, perfil de usuario y un sistema de diseño propio. Mira las pantallas y el sistema de diseño.</p>
+                            <span class="go">Ver caso de estudio <i data-lucide="arrow-right"></i></span>
                         </div>
                     </a>
                     <a href="https://www.figma.com/board/cWmOGcaOgxDtPnxQhmOGTQ/Disen%CC%83o-y-Discovery?node-id=0-1&t=3ePwXMrJoF7p1fBy-1" target="_blank" rel="noopener" class="project">
@@ -333,6 +393,87 @@
                         <span class="go">Ver presentación <i data-lucide="arrow-right"></i></span>
                     </a>
                 </div>
+        </section>
+
+        <section class="card case" id="vibranext">
+            <div class="case-head">
+                <span class="tag">Caso de estudio</span>
+                <h2>Vibranext: una app de gestión agrícola diseñada desde cero</h2>
+                <p>Diseño de una app móvil para que quien trabaja el campo pueda registrar su día a día, controlar su finca y trabajar en equipo, de forma clara y desde el móvil.</p>
+                <div class="facts">
+                    <span><i data-lucide="user-round"></i>Mi rol: UX/UI Designer</span>
+                    <span><i data-lucide="calendar"></i>Jul 2026 - actualidad</span>
+                    <span><i data-lucide="pen-tool"></i>Figma</span>
+                    <span><i data-lucide="smartphone"></i>App móvil</span>
+                </div>
+            </div>
+            <div class="case-body">
+                <h3>Algunas pantallas</h3>
+                <div class="phones">
+                    <figure class="phone"><img src="vx-home.webp" alt="Pantalla de inicio de Vibranext" loading="lazy"><figcaption>Inicio<span>Tiempo, fincas y accesos a un vistazo</span></figcaption></figure>
+                    <figure class="phone"><img src="vx-registro.webp" alt="Pantalla de crear cuenta" loading="lazy"><figcaption>Registro<span>Un formulario corto y sin ruido</span></figcaption></figure>
+                    <figure class="phone"><img src="vx-alarma.webp" alt="Pantalla de nueva alarma" loading="lazy"><figcaption>Nueva alarma<span>Opciones claras con estado seleccionado</span></figcaption></figure>
+                    <figure class="phone"><img src="vx-cultivo.webp" alt="Pantalla de detalle de cultivo" loading="lazy"><figcaption>Detalle de cultivo<span>Datos agrupados por significado</span></figcaption></figure>
+                </div>
+
+                <h3>Qué diseñé</h3>
+                <div class="story">
+                    <div><span class="tile"><i data-lucide="notebook-pen"></i></span><b>Cuaderno de Campo</b><p>25 actividades agrícolas con su flujo completo de creación, edición y detalle, agrupadas por categoría y reconocibles por color e icono.</p></div>
+                    <div><span class="tile"><i data-lucide="users"></i></span><b>Equipo de trabajo</b><p>Invitar a colaboradores, elegir a qué fincas y dispositivos acceden y gestionar las invitaciones enviadas, sin perder lo ya seleccionado.</p></div>
+                    <div><span class="tile"><i data-lucide="circle-user-round"></i></span><b>Perfil y cuenta</b><p>Notificaciones, preferencias de la app con varios idiomas y gestión de la suscripción, con avisos claros antes de cada cambio importante.</p></div>
+                </div>
+
+                <h3>Un sistema de diseño propio</h3>
+                <div class="ds">
+                    <div class="ds-title"><span>Vibranext · Sistema de diseño</span><small>Figma · Iconos Lucide</small></div>
+                    <div class="ds-grid">
+                        <div class="ds-box">
+                            <h4>Color</h4>
+                            <div class="sw">
+                                <div><i style="background:#1fae75"></i><span>Marca</span></div>
+                                <div><i style="background:#212a3a"></i><span>Texto</span></div>
+                                <div><i style="background:#5f7089"></i><span>Secundario</span></div>
+                                <div><i style="background:#e5e9ee"></i><span>Borde</span></div>
+                                <div><i style="background:#3b8fe0"></i><span>Azul</span></div>
+                                <div><i style="background:#7c5cfc"></i><span>Morado</span></div>
+                                <div><i style="background:#e8993a"></i><span>Naranja</span></div>
+                                <div><i style="background:#c93a3f"></i><span>Alerta</span></div>
+                            </div>
+                            <h4 style="margin-top:1.1rem">Tipografía · Figtree</h4>
+                            <div class="type-a">Aa Título</div>
+                            <div class="type-b">Texto de apoyo y etiquetas</div>
+                            <div class="type-c">Detalles y ayudas</div>
+                        </div>
+                        <div class="ds-box">
+                            <h4>Botones y selección</h4>
+                            <div class="ds-btn">Crear alarma</div>
+                            <div class="ds-btn alt">Cancelar</div>
+                            <div class="ds-opt"><span class="ic" style="background:#f1f4f8;color:#5f7089"><i data-lucide="refresh-cw"></i></span>Cada vez que se cumpla</div>
+                            <div class="ds-opt on"><span class="ic" style="background:#fff;color:#1fae75"><i data-lucide="clock"></i></span>Máximo 1 vez por día</div>
+                        </div>
+                        <div class="ds-box">
+                            <h4>Iconos por categoría</h4>
+                            <div class="ds-icons">
+                                <div><span class="ic" style="background:#d8f3e7;color:#1fae75"><i data-lucide="droplets"></i></span>Riego</div>
+                                <div><span class="ic" style="background:#d8f3e7;color:#1fae75"><i data-lucide="wheat"></i></span>Recolectar</div>
+                                <div><span class="ic" style="background:#edf5fe;color:#3b8fe0"><i data-lucide="flask-conical"></i></span>Abonar</div>
+                                <div><span class="ic" style="background:#edf5fe;color:#3b8fe0"><i data-lucide="sprout"></i></span>Foliar</div>
+                                <div><span class="ic" style="background:#f1eefe;color:#7c5cfc"><i data-lucide="bug"></i></span>Plaga</div>
+                                <div><span class="ic" style="background:#f1eefe;color:#7c5cfc"><i data-lucide="shield-check"></i></span>Tratamiento</div>
+                                <div><span class="ic" style="background:#fbf0e3;color:#e8993a"><i data-lucide="scissors"></i></span>Podar</div>
+                                <div><span class="ic" style="background:#fbf0e3;color:#e8993a"><i data-lucide="shovel"></i></span>Terreno</div>
+                            </div>
+                        </div>
+                        <div class="ds-note">
+                            <b><i class="d" style="background:#1fae75"></i>Básicas</b>
+                            <b><i class="d" style="background:#3b8fe0"></i>Fertilizar</b>
+                            <b><i class="d" style="background:#7c5cfc"></i>Fitosanitario</b>
+                            <b><i class="d" style="background:#e8993a"></i>Labores</b>
+                            <span>Cada categoría tiene su color, así se reconoce una actividad antes de leerla.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </section>
 
         <div class="row">
