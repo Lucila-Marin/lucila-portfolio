@@ -217,6 +217,15 @@
         .facts svg { color: #ff9fd3; }
         .case-body { padding: 2rem 2.2rem 2.2rem; }
         .case-body h3 { font-size: 1.05rem; font-weight: 700; margin-bottom: 1.1rem; }
+        .features { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-bottom: 1.2rem; }
+        .features > div { background: var(--cream); border: 1px solid var(--edge); border-radius: 16px; padding: 1.1rem 1.15rem; }
+        .features .tile { background: #fff; margin-bottom: .65rem; }
+        .features b { display: block; font-size: .94rem; margin-bottom: .25rem; }
+        .features p { color: var(--muted); font-size: .85rem; line-height: 1.55; }
+        .goal { display: flex; gap: 1rem; align-items: flex-start; background: var(--tint); border-radius: 16px; padding: 1.2rem 1.3rem; margin-bottom: 2.4rem; }
+        .goal .tile { background: #fff; }
+        .goal b { display: block; font-size: .98rem; margin-bottom: .25rem; }
+        .goal p { color: var(--body); font-size: .9rem; }
         .phones { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; align-items: start; margin-bottom: 2.4rem; }
         .phone { text-align: center; }
         .phone:nth-child(even) { margin-top: 1.6rem; }
@@ -277,9 +286,12 @@
             .phones { grid-template-columns: repeat(2, 1fr); }
             .phone:nth-child(even) { margin-top: 0; }
             .story { grid-template-columns: 1fr; }
+            .features { grid-template-columns: repeat(2, 1fr); }
             .ds-grid { grid-template-columns: 1fr; }
         }
         @media (max-width: 520px) {
+            .features { grid-template-columns: 1fr; }
+            .goal { flex-direction: column; }
             .case-head, .case-body { padding-left: 1.3rem; padding-right: 1.3rem; }
             .edu { grid-template-columns: 1fr; }
             .card { padding: 1.4rem 1.3rem; }
@@ -332,7 +344,7 @@
     <main>
         <section class="card" id="sobre-mi">
             <h2><span class="tile"><i data-lucide="user-round"></i></span>Sobre mí</h2>
-            <p class="lead">Diseñadora UX/UI con formación en diseño centrado en el usuario y experiencia en proyectos de producto, académicos y freelance. Mi background sólido en atención al cliente me permite comprender profundamente las necesidades del usuario final. Apasionada por mejorar experiencias digitales a través de investigación, prototipado y testing.</p>
+            <p class="lead">Diseñadora UX/UI con formación en diseño centrado en el usuario y experiencia en proyectos de producto, académicos y freelance. Mi experiencia sólida en atención al cliente me permite comprender profundamente las necesidades del usuario final. Apasionada por mejorar experiencias digitales a través de investigación, prototipado y testing.</p>
         </section>
 
         <div class="row">
@@ -379,7 +391,7 @@
                         <div>
                             <span class="tag">Caso de estudio</span>
                             <h3>Vibranext - App de gestión agrícola</h3>
-                            <p>App móvil diseñada desde cero: Cuaderno de Campo, invitaciones de equipo, perfil de usuario y un sistema de diseño propio. Mira las pantallas y el sistema de diseño.</p>
+                            <p>App para controlar la finca y los cultivos con las mediciones de sensores propios, diseñada desde cero. Mira las pantallas y el sistema de diseño.</p>
                             <span class="go">Ver caso de estudio <i data-lucide="arrow-right"></i></span>
                         </div>
                     </a>
@@ -408,7 +420,7 @@
             <div class="case-head">
                 <span class="tag">Caso de estudio</span>
                 <h2>Vibranext: una app de gestión agrícola diseñada desde cero</h2>
-                <p>Diseño de una app móvil para que quien trabaja el campo pueda registrar su día a día, controlar su finca y trabajar en equipo, de forma clara y desde el móvil.</p>
+                <p>Vibranext vende dispositivos que miden variables del cultivo, como la humedad o la conductividad. La app es el lugar donde el agricultor ve esos datos y organiza su finca y a su equipo. Hoy está pensada para el agro y se concibió para crecer hacia otras verticales.</p>
                 <div class="facts">
                     <span><i data-lucide="user-round"></i>Mi rol: UX/UI Designer</span>
                     <span><i data-lucide="calendar"></i>Jul 2026 - actualidad</span>
@@ -417,6 +429,18 @@
                 </div>
             </div>
             <div class="case-body">
+                <h3>Qué puede hacer el usuario</h3>
+                <div class="features">
+                    <div><span class="tile"><i data-lucide="map-pinned"></i></span><b>Su finca en el mapa</b><p>Marca su finca y la divide en sectores.</p></div>
+                    <div><span class="tile"><i data-lucide="sprout"></i></span><b>Cultivos con seguimiento</b><p>Crea sus cultivos y ve sus avances y mediciones.</p></div>
+                    <div><span class="tile"><i data-lucide="bell-ring"></i></span><b>Alarmas</b><p>Avisos para cualquier evento del cultivo, para no olvidarse de nada.</p></div>
+                    <div><span class="tile"><i data-lucide="users"></i></span><b>Equipos de trabajo</b><p>Crea equipos y les asigna actividades sobre cada cultivo.</p></div>
+                </div>
+                <div class="goal">
+                    <span class="tile"><i data-lucide="target"></i></span>
+                    <div><b>El reto de diseño</b><p>Diseñar desde cero una app que sirva hoy a quien trabaja el campo y que pueda crecer mañana a otros sectores. Por eso construí un sistema de diseño propio, con componentes reutilizables y un lenguaje visual (color e icono por categoría) fácil de ampliar.</p></div>
+                </div>
+
                 <h3>Algunas pantallas</h3>
                 <div class="phones">
                     <figure class="phone"><img src="vx-home.webp" alt="Pantalla de inicio de Vibranext" loading="lazy"><figcaption>Inicio<span>Tiempo, fincas y accesos a un vistazo</span></figcaption></figure>
